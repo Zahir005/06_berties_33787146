@@ -86,7 +86,7 @@ npm install dotenv
 ```ini
 DB_HOST=localhost
 DB_USER=berties_books_app
-DB_PASSWORD=qwertyuiop
+DB_PASSWORD=your_db_password
 DB_NAME=berties_books
 ```
 
