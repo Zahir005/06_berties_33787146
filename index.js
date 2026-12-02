@@ -28,7 +28,7 @@ app.locals.shopData = {shopName: "Bertie's Books"}
 
 // Create a session
 app.use(session({
-    secret: 'somerandomstuff',
+    secret: process.env.SESSION_SECRET || 'dev-only-change-me',
     resave: false,
     saveUninitialized: false,
     cookie: {
